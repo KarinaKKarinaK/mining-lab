@@ -1,8 +1,33 @@
-# Mining Lab
+<p align="center">
+  <a href="https://data-mining-wb.vercel.app">
+    <img src="docs/banner.jpg" alt="Mining Lab: learn data mining by hand, then test it in a live lab" width="100%">
+  </a>
+</p>
 
-**Live site: https://data-mining-wb.vercel.app**
+<p align="center">
+  <a href="https://data-mining-wb.vercel.app"><b>Live demo</b></a>
+  &nbsp;·&nbsp;
+  <a href="#whats-inside">What's inside</a>
+  &nbsp;·&nbsp;
+  <a href="#topics">Topics</a>
+  &nbsp;·&nbsp;
+  <a href="#run-locally">Run locally</a>
+</p>
 
-An interactive guide to data mining: preprocessing, classification, clustering and association rules. Each topic gives you the idea in plain words, the formulas, a worked example, and labs where you change the data and watch the algorithm respond.
+An interactive guide to data mining: preprocessing, classification, clustering and association rules. Each topic gives you the idea in plain words, the formulas, a worked example, and labs where you change the data and watch the algorithm respond. Everything runs in your browser.
+
+<p align="center">
+  <a href="https://data-mining-wb.vercel.app"><img src="docs/home.jpg" alt="Home page with the topic list and the pipeline graph" width="100%"></a>
+</p>
+
+| Topic pages | Dataset playground |
+|---|---|
+| [![k-means topic page with the formula and step-by-step lab](docs/kmeans.jpg)](https://data-mining-wb.vercel.app/learn/kmeans) | [![Playground clustering generated blobs](docs/playground.jpg)](https://data-mining-wb.vercel.app/playground) |
+| Plain words first, then the formula, then a lab. | Run clustering or kNN on shapes, Iris or your own CSV. |
+
+<p align="center">
+  <a href="https://data-mining-wb.vercel.app/practice/flashcards"><img src="docs/flashcards.jpg" alt="Flashcards with progress counters" width="100%"></a>
+</p>
 
 ## What's inside
 
